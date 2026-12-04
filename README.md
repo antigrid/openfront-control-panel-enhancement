@@ -25,9 +25,9 @@ other take over. For this script, use `window.openfront.controlPanelEnhancement.
 
 ## Screenshots
 
-![At 38% of capacity, a 20% attack leaves 31%.](assets/screenshots/control-panel-after-1.png)
+![At 38% of capacity, a 20% attack leaves 31%.](https://raw.githubusercontent.com/antigrid/openfront-control-panel-enhancement/main/assets/screenshots/control-panel-after-1.png)
 
-![At 82% of capacity, a 68% attack leaves 26%.](assets/screenshots/control-panel-after-2.png)
+![At 82% of capacity, a 68% attack leaves 26%.](https://raw.githubusercontent.com/antigrid/openfront-control-panel-enhancement/main/assets/screenshots/control-panel-after-2.png)
 
 ## Thresholds & colors
 
@@ -44,15 +44,7 @@ The current badge and the band indicate relative troop growth.
 
 ## Install
 
-This guide covers v0.1.0. Install a userscript manager such as Tampermonkey
-or Violentmonkey, then choose one source.
-
-- **Published release** — Install from [Greasy Fork](https://greasyfork.org/en/scripts/563121-openfront-io-control-panel-enhancement)
-  and keep auto-updates enabled.
-- **Local checkout** — Use this option if Greasy Fork lists an older version.
-  Create a script in your manager, replace the template with the contents of
-  [`openfront-control-panel-enhancement.user.js`](openfront-control-panel-enhancement.user.js)
-  and save it.
+Install a userscript manager such as Tampermonkey or Violentmonkey. On the [Greasy Fork listing](https://greasyfork.org/en/scripts/563121-openfront-io-control-panel-enhancement), click **Install this script** and confirm in your manager.
 
 ## Supported sites
 
